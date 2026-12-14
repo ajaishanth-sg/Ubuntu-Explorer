@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windowstyle"
+version = "0.13.4"
+description = "WindowStyle, what GNOME Files should have always been"
+requires-python = ">=3.12"
+authors = [
+    {name = "windowstyledev"}
+]
+license = "MIT"
+dependencies = [
+    "PyGObject",
+]
+keywords = ["gnome", "nautilus", "disk", "filesystem", "extension", "storage", "volumes"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: POSIX :: Linux",
+]
+
+[project.urls]
+Homepage = "https://github.com/windowstyledev/windowstyle"
+Source = "https://github.com/windowstyledev/windowstyle"
+Changelog = "https://github.com/windowstyledev/windowstyle/releases"
+Issues = "https://github.com/windowstyledev/windowstyle/issues"
+
+[tool.setuptools]
+py-modules = ["windowstyle"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+# E/W = pycodestyle, F = pyflakes, I = isort
+ignore = [
+    "E402",  # gi.require_version() must precede gi.repository imports — required pattern
+]
+
+[tool.ruff.format]
+quote-style = "double"

@@ -1,0 +1,457 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: windowstyle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 11:48-0800\n"
+"PO-Revision-Date: 2026-07-30 05:22+0000\n"
+"Last-Translator: Unai Lomas\n"
+"Language-Team: Portuguese\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: windowstyle/bookmarks.py
+msgid "Change Icon"
+msgstr ""
+
+#: windowstyle/bookmarks.py
+msgid "Search icons…"
+msgstr ""
+
+#: windowstyle/bookmarks.py
+msgid "Reset"
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Select"
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Beta"
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Early access feature. It may contain bugs or inconsistencies."
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Column View"
+msgstr ""
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} item"
+msgstr[1] "{n} itens"
+
+#: windowstyle/common.py
+msgid "Today"
+msgstr "Hoje"
+
+#: windowstyle/common.py
+msgid "Yesterday"
+msgstr "Ontem"
+
+#: windowstyle/common.py
+msgid "Tomorrow"
+msgstr "Amanhã"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "há {n} dia"
+msgstr[1] "há {n} dias"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} day"
+msgid_plural "In {n} days"
+msgstr[0] "daqui a {n} dia"
+msgstr[1] "daqui a {n} dias"
+
+#: windowstyle/common.py
+msgid "This week"
+msgstr "Esta semana"
+
+#: windowstyle/common.py
+msgid "Last week"
+msgstr "Semana passada"
+
+#: windowstyle/common.py
+msgid "Next week"
+msgstr "Próxima semana"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} week ago"
+msgid_plural "{n} weeks ago"
+msgstr[0] "há {n} semana"
+msgstr[1] "há {n} semanas"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} week"
+msgid_plural "In {n} weeks"
+msgstr[0] "daqui a {n} semana"
+msgstr[1] "daqui a {n} semanas"
+
+#: windowstyle/common.py
+msgid "This month"
+msgstr "Este mês"
+
+#: windowstyle/common.py
+msgid "Last month"
+msgstr "Mês passado"
+
+#: windowstyle/common.py
+msgid "Next month"
+msgstr "Próximo mês"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "há {n} mês"
+msgstr[1] "há {n} meses"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} month"
+msgid_plural "In {n} months"
+msgstr[0] "daqui a {n} mês"
+msgstr[1] "daqui a {n} meses"
+
+#: windowstyle/common.py
+msgid "This year"
+msgstr "Este ano"
+
+#: windowstyle/common.py
+msgid "Last year"
+msgstr "Ano passado"
+
+#: windowstyle/common.py
+msgid "Next year"
+msgstr "Próximo ano"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "há {n} ano"
+msgstr[1] "há {n} anos"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} year"
+msgid_plural "In {n} years"
+msgstr[0] "daqui a {n} ano"
+msgstr[1] "daqui a {n} anos"
+
+#: windowstyle/components.py
+msgid "Rename"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Open in New Tab"
+msgstr "Abrir em Nova Aba"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Window"
+msgstr "Abrir em Nova Janela"
+
+#: windowstyle/context_menu.py
+msgid "Open With…"
+msgstr "Abrir Com…"
+
+#: windowstyle/context_menu.py
+msgid "Remove from Bookmarks"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Add to Bookmarks"
+msgstr ""
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Unpin from My Computer"
+msgstr ""
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Pin to My Computer"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "New Folder…"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "New Document"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Rename…"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Compress…"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Move to Trash"
+msgstr ""
+
+#: windowstyle/main.py
+msgid "My Computer Settings"
+msgstr "Configurações de Meu Computador"
+
+#: windowstyle/main.py
+msgid "Open My Computer"
+msgstr "Abrir Meu Computador"
+
+#: windowstyle/main.py
+msgid "Recommended Apps"
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Other Apps"
+msgstr ""
+
+#: windowstyle/main.py
+msgid "General"
+msgstr "Geral"
+
+#: windowstyle/main.py
+msgid "Computer view"
+msgstr "Vista Computador"
+
+#: windowstyle/main.py
+msgid "Start on the Computer view"
+msgstr "Iniciar na vista Computador"
+
+#: windowstyle/main.py
+msgid "Launch directly to the Computer view instead of Home"
+msgstr "Abrir diretamente na vista Computador em vez da Pasta pessoal"
+
+#: windowstyle/main.py
+msgid "Panel visibility"
+msgstr "Visibilidade do painel"
+
+#: windowstyle/main.py
+msgid ""
+"Choose how each group appears. Visible: shows the group as a normal "
+"separated section. Merged: folds the group into the On this Computer group. "
+"Hidden: hides the group entirely."
+msgstr ""
+"Escolha como cada grupo aparece. Visível: mostra o grupo como uma secção "
+"separada normal. Integrado: integra o grupo no grupo Neste computador. "
+"Oculto: esconde o grupo completamente."
+
+#: windowstyle/main.py
+msgid "Visible"
+msgstr "Visível"
+
+#: windowstyle/main.py
+msgid "Merged"
+msgstr "Integrado"
+
+#: windowstyle/main.py
+msgid "Hidden"
+msgstr "Oculto"
+
+#: windowstyle/main.py windowstyle/my_computer_view.py
+msgid "Preferred Folders"
+msgstr "Pastas preferidas"
+
+#: windowstyle/main.py
+msgid "Show system partitions"
+msgstr "Mostrar partições do sistema"
+
+#: windowstyle/main.py
+msgid "Include boot and EFI partitions in the System group"
+msgstr "Incluir as partições de arranque e EFI no grupo Sistema"
+
+#: windowstyle/main.py
+#, fuzzy
+msgid "Hidden drives"
+msgstr "Oculto"
+
+#: windowstyle/main.py
+msgid "Drives you manually hide from the Computer view will appear here."
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Sidebar visibility"
+msgstr "Visibilidade da barra lateral"
+
+#: windowstyle/main.py
+msgid "Choose which locations appear on the sidebar."
+msgstr "Escolha quais localizações aparecem na barra lateral."
+
+#: windowstyle/main.py
+msgid "Bar Color"
+msgstr "Cor da barra"
+
+#: windowstyle/main.py
+msgid "Select or customize the bar color."
+msgstr "Selecione ou personalize a cor da barra."
+
+#: windowstyle/main.py
+msgid "Color mode"
+msgstr "Modo de cor"
+
+#: windowstyle/main.py
+msgid "System accent"
+msgstr "Destaque do sistema"
+
+#: windowstyle/main.py
+msgid "Custom color"
+msgstr "Cor personalizada"
+
+#: windowstyle/main.py
+msgid "Custom gradient"
+msgstr "Gradiente personalizado"
+
+#: windowstyle/main.py
+msgid "Color"
+msgstr "Cor"
+
+#: windowstyle/main.py
+msgid "Start color"
+msgstr "Cor inicial"
+
+#: windowstyle/main.py
+msgid "End color"
+msgstr "Cor final"
+
+#: windowstyle/main.py
+msgid "Extension"
+msgstr "Extensão"
+
+#: windowstyle/main.py
+msgid "Version"
+msgstr "Versão"
+
+#: windowstyle/main.py
+msgid "Author"
+msgstr "Autor"
+
+#: windowstyle/main.py
+msgid "Source code"
+msgstr "Código-fonte"
+
+#: windowstyle/main.py
+msgid "GitHub"
+msgstr "GitHub"
+
+#: windowstyle/my_computer_view.py
+msgid "Mount"
+msgstr "Montar"
+
+#: windowstyle/my_computer_view.py
+msgid "Hide"
+msgstr ""
+
+#: windowstyle/my_computer_view.py
+msgid "System"
+msgstr "Sistema"
+
+#: windowstyle/my_computer_view.py
+msgid "On this Computer"
+msgstr "Neste computador"
+
+#: windowstyle/my_computer_view.py
+msgid "Removable"
+msgstr "Removível"
+
+#: windowstyle/my_computer_view.py
+msgid "Disc"
+msgstr "Disco"
+
+#: windowstyle/widgets.py
+msgid "Not mounted"
+msgstr "Não montado"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{free} free of {total}"
+msgstr "{free} livre de {total}"
+
+#: windowstyle/widgets.py
+msgid "Program"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Audio"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Font"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Image"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Archive"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Markup"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Text"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Video"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Contacts"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Calendar"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Document"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Presentation"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Spreadsheet"
+msgstr ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] ""
+msgstr[1] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{first} and {second}"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Dimensions"
+msgstr ""

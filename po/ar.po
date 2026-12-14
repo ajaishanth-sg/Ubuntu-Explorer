@@ -1,0 +1,501 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: windowstyle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 11:48-0800\n"
+"PO-Revision-Date: 2026-07-30 05:21+0000\n"
+"Last-Translator: windowstyledev\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#: windowstyle/bookmarks.py
+msgid "Change Icon"
+msgstr ""
+
+#: windowstyle/bookmarks.py
+msgid "Search icons…"
+msgstr ""
+
+#: windowstyle/bookmarks.py
+msgid "Reset"
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Select"
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Beta"
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Early access feature. It may contain bugs or inconsistencies."
+msgstr ""
+
+#: windowstyle/column_view.py
+msgid "Column View"
+msgstr ""
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "لا عناصر"
+msgstr[1] "عنصرٌ واحد"
+msgstr[2] "عنصرين"
+msgstr[3] "{n} عناصر"
+msgstr[4] "{n} عنصرًا"
+msgstr[5] "{n} عنصر"
+
+#: windowstyle/common.py
+msgid "Today"
+msgstr "اليوم"
+
+#: windowstyle/common.py
+msgid "Yesterday"
+msgstr "أمس"
+
+#: windowstyle/common.py
+msgid "Tomorrow"
+msgstr "غدًا"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "منذ {n} يوم"
+msgstr[1] "منذ يوم واحد"
+msgstr[2] "منذ يومين"
+msgstr[3] "منذ {n} أيام"
+msgstr[4] "منذ {n} يومًا"
+msgstr[5] "منذ {n} يوم"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} day"
+msgid_plural "In {n} days"
+msgstr[0] "خلال {n} يوم"
+msgstr[1] "خلال يوم واحد"
+msgstr[2] "خلال يومين"
+msgstr[3] "خلال {n} أيام"
+msgstr[4] "خلال {n} يومًا"
+msgstr[5] "خلال {n} يوم"
+
+#: windowstyle/common.py
+msgid "This week"
+msgstr "هذا الأسبوع"
+
+#: windowstyle/common.py
+msgid "Last week"
+msgstr "الأسبوع الماضي"
+
+#: windowstyle/common.py
+msgid "Next week"
+msgstr "الأسبوع القادم"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} week ago"
+msgid_plural "{n} weeks ago"
+msgstr[0] "منذ {n} أسبوع"
+msgstr[1] "منذ أسبوع واحد"
+msgstr[2] "منذ أسبوعين"
+msgstr[3] "منذ {n} أسابيع"
+msgstr[4] "منذ {n} أسبوعًا"
+msgstr[5] "منذ {n} أسبوع"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} week"
+msgid_plural "In {n} weeks"
+msgstr[0] "خلال {n} أسبوع"
+msgstr[1] "خلال أسبوع واحد"
+msgstr[2] "خلال أسبوعين"
+msgstr[3] "خلال {n} أسابيع"
+msgstr[4] "خلال {n} أسبوعًا"
+msgstr[5] "خلال {n} أسبوع"
+
+#: windowstyle/common.py
+msgid "This month"
+msgstr "هذا الشهر"
+
+#: windowstyle/common.py
+msgid "Last month"
+msgstr "الشهر الماضي"
+
+#: windowstyle/common.py
+msgid "Next month"
+msgstr "الشهر القادم"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "منذ {n} شهر"
+msgstr[1] "منذ شهر واحد"
+msgstr[2] "منذ شهرين"
+msgstr[3] "منذ {n} أشهر"
+msgstr[4] "منذ {n} شهرًا"
+msgstr[5] "منذ {n} شهر"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} month"
+msgid_plural "In {n} months"
+msgstr[0] "خلال {n} شهر"
+msgstr[1] "خلال شهر واحد"
+msgstr[2] "خلال شهرين"
+msgstr[3] "خلال {n} أشهر"
+msgstr[4] "خلال {n} شهرًا"
+msgstr[5] "خلال {n} شهر"
+
+#: windowstyle/common.py
+msgid "This year"
+msgstr "هذا العام"
+
+#: windowstyle/common.py
+msgid "Last year"
+msgstr "العام الماضي"
+
+#: windowstyle/common.py
+msgid "Next year"
+msgstr "العام القادم"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "منذ {n} سنة"
+msgstr[1] "منذ سنة واحدة"
+msgstr[2] "منذ سنتين"
+msgstr[3] "منذ {n} سنوات"
+msgstr[4] "منذ {n} سنة"
+msgstr[5] "منذ {n} سنة"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} year"
+msgid_plural "In {n} years"
+msgstr[0] "خلال {n} سنة"
+msgstr[1] "خلال سنة واحدة"
+msgstr[2] "خلال سنتين"
+msgstr[3] "خلال {n} سنوات"
+msgstr[4] "خلال {n} سنة"
+msgstr[5] "خلال {n} سنة"
+
+#: windowstyle/components.py
+msgid "Rename"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Open in New Tab"
+msgstr "افتح في علامة تبويب جديدة"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Window"
+msgstr "افتح في نافذة جديدة"
+
+#: windowstyle/context_menu.py
+msgid "Open With…"
+msgstr "افتح باستخدام…"
+
+#: windowstyle/context_menu.py
+msgid "Remove from Bookmarks"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Add to Bookmarks"
+msgstr ""
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Unpin from My Computer"
+msgstr ""
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Pin to My Computer"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "New Folder…"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "New Document"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Rename…"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Compress…"
+msgstr ""
+
+#: windowstyle/context_menu.py
+msgid "Move to Trash"
+msgstr ""
+
+#: windowstyle/main.py
+msgid "My Computer Settings"
+msgstr "إعدادات جهاز الكمبيوتر"
+
+#: windowstyle/main.py
+msgid "Open My Computer"
+msgstr "افتح جهاز الكمبيوتر"
+
+#: windowstyle/main.py
+msgid "Recommended Apps"
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Other Apps"
+msgstr ""
+
+#: windowstyle/main.py
+msgid "General"
+msgstr "عام"
+
+#: windowstyle/main.py
+msgid "Computer view"
+msgstr "عرض الكمبيوتر"
+
+#: windowstyle/main.py
+msgid "Start on the Computer view"
+msgstr "البدء في عرض الكمبيوتر"
+
+#: windowstyle/main.py
+msgid "Launch directly to the Computer view instead of Home"
+msgstr "الفتح مباشرة على عرض الكمبيوتر بدلاً من المجلد الرئيسي"
+
+#: windowstyle/main.py
+msgid "Panel visibility"
+msgstr "ظهور اللوحة"
+
+#: windowstyle/main.py
+msgid ""
+"Choose how each group appears. Visible: shows the group as a normal "
+"separated section. Merged: folds the group into the On this Computer group. "
+"Hidden: hides the group entirely."
+msgstr ""
+"اختر كيفية ظهور كل مجموعة. ظاهر: يظهر المجموعة كقسم منفصل عادي. مدمج: يطوي "
+"المجموعة ضمن مجموعة \"على هذا الكمبيوتر\". مخفي: يخفي المجموعة تماماً."
+
+#: windowstyle/main.py
+msgid "Visible"
+msgstr "ظاهر"
+
+#: windowstyle/main.py
+msgid "Merged"
+msgstr "مدمج"
+
+#: windowstyle/main.py
+msgid "Hidden"
+msgstr "مخفي"
+
+#: windowstyle/main.py windowstyle/my_computer_view.py
+msgid "Preferred Folders"
+msgstr "المجلدات المفضلة"
+
+#: windowstyle/main.py
+msgid "Show system partitions"
+msgstr "إظهار أقسام النظام"
+
+#: windowstyle/main.py
+msgid "Include boot and EFI partitions in the System group"
+msgstr "تضمين أقسام الإقلاع و EFI في مجموعة النظام"
+
+#: windowstyle/main.py
+#, fuzzy
+msgid "Hidden drives"
+msgstr "مخفي"
+
+#: windowstyle/main.py
+msgid "Drives you manually hide from the Computer view will appear here."
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Sidebar visibility"
+msgstr "ظهور الشريط الجانبي"
+
+#: windowstyle/main.py
+msgid "Choose which locations appear on the sidebar."
+msgstr "اختر المواقع التي تظهر في الشريط الجانبي."
+
+#: windowstyle/main.py
+msgid "Bar Color"
+msgstr "لون الشريط"
+
+#: windowstyle/main.py
+msgid "Select or customize the bar color."
+msgstr "اختر لون الشريط أو قم بتخصيصه."
+
+#: windowstyle/main.py
+msgid "Color mode"
+msgstr "وضع اللون"
+
+#: windowstyle/main.py
+msgid "System accent"
+msgstr "لون النظام المميز"
+
+#: windowstyle/main.py
+msgid "Custom color"
+msgstr "لون مخصص"
+
+#: windowstyle/main.py
+msgid "Custom gradient"
+msgstr "تدرج مخصص"
+
+#: windowstyle/main.py
+msgid "Color"
+msgstr "اللون"
+
+#: windowstyle/main.py
+msgid "Start color"
+msgstr "لون البداية"
+
+#: windowstyle/main.py
+msgid "End color"
+msgstr "لون النهاية"
+
+#: windowstyle/main.py
+msgid "Extension"
+msgstr "الامتداد"
+
+#: windowstyle/main.py
+msgid "Version"
+msgstr "الإصدار"
+
+#: windowstyle/main.py
+msgid "Author"
+msgstr "المؤلف"
+
+#: windowstyle/main.py
+msgid "Source code"
+msgstr "شفرة المصدر"
+
+#: windowstyle/main.py
+msgid "GitHub"
+msgstr "جيت هاب"
+
+#: windowstyle/my_computer_view.py
+msgid "Mount"
+msgstr "ضم"
+
+#: windowstyle/my_computer_view.py
+msgid "Hide"
+msgstr ""
+
+#: windowstyle/my_computer_view.py
+msgid "System"
+msgstr "النظام"
+
+#: windowstyle/my_computer_view.py
+msgid "On this Computer"
+msgstr "على هذا الكمبيوتر"
+
+#: windowstyle/my_computer_view.py
+msgid "Removable"
+msgstr "قابلة للإزالة"
+
+#: windowstyle/my_computer_view.py
+msgid "Disc"
+msgstr "قرص"
+
+#: windowstyle/widgets.py
+msgid "Not mounted"
+msgstr "غير موصول"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{free} free of {total}"
+msgstr "متوفر {free} من {total}"
+
+#: windowstyle/widgets.py
+msgid "Program"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Audio"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Font"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Image"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Archive"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Markup"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Text"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Video"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Contacts"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Calendar"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Document"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Presentation"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Spreadsheet"
+msgstr ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{first} and {second}"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Dimensions"
+msgstr ""

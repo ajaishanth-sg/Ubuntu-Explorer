@@ -1,0 +1,462 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the WindowStyle package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WindowStyle 0.12.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 11:48-0800\n"
+"PO-Revision-Date: 2026-08-10 22:52+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: none\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: windowstyle/bookmarks.py
+msgid "Change Icon"
+msgstr "Muuda ikooni"
+
+#: windowstyle/bookmarks.py
+msgid "Search icons…"
+msgstr "Otsi ikoone…"
+
+#: windowstyle/bookmarks.py
+msgid "Reset"
+msgstr "Lähtesta"
+
+#: windowstyle/column_view.py
+msgid "Select"
+msgstr "Vali"
+
+#: windowstyle/column_view.py
+msgid "Beta"
+msgstr "Beetaversioon"
+
+#: windowstyle/column_view.py
+msgid "Early access feature. It may contain bugs or inconsistencies."
+msgstr "Katsetusjärgus funktsionaalsus. Võib sisaldada vigu ja vasturääkivusi."
+
+#: windowstyle/column_view.py
+msgid "Column View"
+msgstr "Veeruvaade"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} objekt"
+msgstr[1] "{n} objekti"
+
+#: windowstyle/common.py
+msgid "Today"
+msgstr "Täna"
+
+#: windowstyle/common.py
+msgid "Yesterday"
+msgstr "Eile"
+
+#: windowstyle/common.py
+msgid "Tomorrow"
+msgstr "Homme"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} päeva eest"
+msgstr[1] "{n} päeva eest"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} day"
+msgid_plural "In {n} days"
+msgstr[0] "{n} päeva pärast"
+msgstr[1] "{n} päeva pärast"
+
+#: windowstyle/common.py
+msgid "This week"
+msgstr "Sel nädalal"
+
+#: windowstyle/common.py
+msgid "Last week"
+msgstr "Eelmisel nädalal"
+
+#: windowstyle/common.py
+msgid "Next week"
+msgstr "Järgmisel nädalal"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} week ago"
+msgid_plural "{n} weeks ago"
+msgstr[0] "{n} nädala eest"
+msgstr[1] "{n} nädala eest"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} week"
+msgid_plural "In {n} weeks"
+msgstr[0] "{n} nädala pärast"
+msgstr[1] "{n} nädala pärast"
+
+#: windowstyle/common.py
+msgid "This month"
+msgstr "Sel kuul"
+
+#: windowstyle/common.py
+msgid "Last month"
+msgstr "Eelmisel kuul"
+
+#: windowstyle/common.py
+msgid "Next month"
+msgstr "Järgmisel kuul"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} kuu eest"
+msgstr[1] "{n} kuu eest"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} month"
+msgid_plural "In {n} months"
+msgstr[0] "{n} kuu pärast"
+msgstr[1] "{n} kuu pärast"
+
+#: windowstyle/common.py
+msgid "This year"
+msgstr "Sel aastal"
+
+#: windowstyle/common.py
+msgid "Last year"
+msgstr "Eelmisel aastal"
+
+#: windowstyle/common.py
+msgid "Next year"
+msgstr "Järgmisel aastal"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} aasta tagasi"
+msgstr[1] "{n} aastat tagasi"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} year"
+msgid_plural "In {n} years"
+msgstr[0] "{n} aasta pärast"
+msgstr[1] "{n} aasta pärast"
+
+#: windowstyle/components.py
+msgid "Rename"
+msgstr "Muuda nime"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Tab"
+msgstr "Ava uuel vahekaardil"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Window"
+msgstr "Ava uues aknas"
+
+#: windowstyle/context_menu.py
+msgid "Open With…"
+msgstr "Ava rakendusega…"
+
+#: windowstyle/context_menu.py
+msgid "Remove from Bookmarks"
+msgstr "Eemalda järjehoidjate seast"
+
+#: windowstyle/context_menu.py
+msgid "Add to Bookmarks"
+msgstr "Lisa järjehoidjaks"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Unpin from My Computer"
+msgstr "Lõpeta minu arvutis esiletõstmine"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Pin to My Computer"
+msgstr "Tõsta minu arvutis esile"
+
+#: windowstyle/context_menu.py
+msgid "New Folder…"
+msgstr "Uus kaust…"
+
+#: windowstyle/context_menu.py
+msgid "New Document"
+msgstr "Uus dokument"
+
+#: windowstyle/context_menu.py
+msgid "Rename…"
+msgstr "Muuda nime…"
+
+#: windowstyle/context_menu.py
+msgid "Compress…"
+msgstr "Paki kokku…"
+
+#: windowstyle/context_menu.py
+msgid "Move to Trash"
+msgstr "Viska prügikasti"
+
+#: windowstyle/main.py
+msgid "My Computer Settings"
+msgstr "Minu arvuti seadistused"
+
+#: windowstyle/main.py
+msgid "Open My Computer"
+msgstr "Ava minu arvutis"
+
+#: windowstyle/main.py
+msgid "Recommended Apps"
+msgstr "Soovitatud rakendused"
+
+#: windowstyle/main.py
+msgid "Other Apps"
+msgstr "Muud rakendused"
+
+#: windowstyle/main.py
+msgid "General"
+msgstr "Üldised"
+
+#: windowstyle/main.py
+msgid "Computer view"
+msgstr "Arvutivaade"
+
+#: windowstyle/main.py
+msgid "Start on the Computer view"
+msgstr "Käivita arvutivaates"
+
+#: windowstyle/main.py
+msgid "Launch directly to the Computer view instead of Home"
+msgstr "Avalehe asemel käivita kohe arvutivaates"
+
+#: windowstyle/main.py
+msgid "Panel visibility"
+msgstr "Riba nähtavus"
+
+#: windowstyle/main.py
+msgid ""
+"Choose how each group appears. Visible: shows the group as a normal "
+"separated section. Merged: folds the group into the On this Computer group. "
+"Hidden: hides the group entirely."
+msgstr ""
+"Vali, kuidas iga rühm kuvatakse. Nähtav: kuvab rühma tavalise eraldiseisva "
+"osana. Ühendatud: liidab rühma rühmaga „Selles arvutis“. Peidetud: peidab "
+"rühma täielikult."
+
+#: windowstyle/main.py
+msgid "Visible"
+msgstr "Nähtav"
+
+#: windowstyle/main.py
+msgid "Merged"
+msgstr "Mestitud"
+
+#: windowstyle/main.py
+msgid "Hidden"
+msgstr "Peidetud"
+
+#: windowstyle/main.py windowstyle/my_computer_view.py
+msgid "Preferred Folders"
+msgstr "Eelistatud kaustad"
+
+#: windowstyle/main.py
+msgid "Show system partitions"
+msgstr "Näita süsteemi partitsioone"
+
+#: windowstyle/main.py
+msgid "Include boot and EFI partitions in the System group"
+msgstr "Kaasa süsteemipartitsioonide gruppi ka „boot“ ja „EFI“ partitsioonid"
+
+#: windowstyle/main.py
+#, fuzzy
+msgid "Hidden drives"
+msgstr "Peidetud"
+
+#: windowstyle/main.py
+msgid "Drives you manually hide from the Computer view will appear here."
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Sidebar visibility"
+msgstr "Külgpaani nähtavus"
+
+#: windowstyle/main.py
+msgid "Choose which locations appear on the sidebar."
+msgstr "Vali külgpaanil kuvatavad asukohad."
+
+#: windowstyle/main.py
+msgid "Bar Color"
+msgstr "Riba värv"
+
+#: windowstyle/main.py
+msgid "Select or customize the bar color."
+msgstr "Vali riba värv või kohenda seda."
+
+#: windowstyle/main.py
+msgid "Color mode"
+msgstr "Värvirežiim"
+
+#: windowstyle/main.py
+msgid "System accent"
+msgstr "Süsteemi akstentvärv"
+
+#: windowstyle/main.py
+msgid "Custom color"
+msgstr "Sinu valitud värv"
+
+#: windowstyle/main.py
+msgid "Custom gradient"
+msgstr "Sinu valitud gradient"
+
+#: windowstyle/main.py
+msgid "Color"
+msgstr "Värv"
+
+#: windowstyle/main.py
+msgid "Start color"
+msgstr "Lähtevärv"
+
+#: windowstyle/main.py
+msgid "End color"
+msgstr "Lõppvärv"
+
+#: windowstyle/main.py
+msgid "Extension"
+msgstr "Lisamoodul"
+
+#: windowstyle/main.py
+msgid "Version"
+msgstr "Versioon"
+
+#: windowstyle/main.py
+msgid "Author"
+msgstr "Autor"
+
+#: windowstyle/main.py
+msgid "Source code"
+msgstr "Lähtekood"
+
+#: windowstyle/main.py
+msgid "GitHub"
+msgstr "GitHub"
+
+#: windowstyle/my_computer_view.py
+msgid "Mount"
+msgstr "Haagi"
+
+#: windowstyle/my_computer_view.py
+msgid "Hide"
+msgstr ""
+
+#: windowstyle/my_computer_view.py
+msgid "System"
+msgstr "Süsteem"
+
+#: windowstyle/my_computer_view.py
+msgid "On this Computer"
+msgstr "Selles arvutis"
+
+#: windowstyle/my_computer_view.py
+msgid "Removable"
+msgstr "Eemaldatav"
+
+#: windowstyle/my_computer_view.py
+msgid "Disc"
+msgstr "Ketas"
+
+#: windowstyle/widgets.py
+msgid "Not mounted"
+msgstr "Pole haagitud"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{free} free of {total}"
+msgstr "{free} on vaba {total} kogumahust"
+
+#: windowstyle/widgets.py
+msgid "Program"
+msgstr "Programm"
+
+#: windowstyle/widgets.py
+msgid "Audio"
+msgstr "Helifail"
+
+#: windowstyle/widgets.py
+msgid "Font"
+msgstr "Kirjatüüp"
+
+#: windowstyle/widgets.py
+msgid "Image"
+msgstr "Pilt"
+
+#: windowstyle/widgets.py
+msgid "Archive"
+msgstr "Arhiivifail"
+
+#: windowstyle/widgets.py
+msgid "Markup"
+msgstr "Fail märgistuskeeles"
+
+#: windowstyle/widgets.py
+msgid "Text"
+msgstr "Tekst"
+
+#: windowstyle/widgets.py
+msgid "Video"
+msgstr "Video"
+
+#: windowstyle/widgets.py
+msgid "Contacts"
+msgstr "Kontaktid"
+
+#: windowstyle/widgets.py
+msgid "Calendar"
+msgstr "Kalender"
+
+#: windowstyle/widgets.py
+msgid "Document"
+msgstr "Dokument"
+
+#: windowstyle/widgets.py
+msgid "Presentation"
+msgstr "Esitlus"
+
+#: windowstyle/widgets.py
+msgid "Spreadsheet"
+msgstr "Arvutustabel"
+
+#: windowstyle/widgets.py
+#, fuzzy, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] "Dokument"
+msgstr[1] "Dokument"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{first} and {second}"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Dimensions"
+msgstr "Mõõdud"

@@ -1,0 +1,14 @@
+pkgbase = windowstyle
+	pkgdesc = WindowStyle, what GNOME Files should have always been
+	pkgver = 0.13.4
+	pkgrel = 1
+	url = https://github.com/windowstyledev/windowstyle
+	arch = any
+	license = MIT
+	makedepends = gettext
+	depends = python-nautilus
+	depends = libadwaita
+	source = windowstyle-0.13.4.tar.gz::https://github.com/windowstyledev/windowstyle/archive/refs/tags/v0.13.4.tar.gz
+	sha256sums = SKIP
+
+pkgname = windowstyle

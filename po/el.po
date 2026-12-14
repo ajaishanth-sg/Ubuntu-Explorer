@@ -1,0 +1,463 @@
+#
+# yiannis ioannides <git@yioannides.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: windowstyle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 11:48-0800\n"
+"PO-Revision-Date: 2026-07-30 05:22+0000\n"
+"Last-Translator: yiannis ioannides <git@yioannides.com>\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Gtranslator 50.0\n"
+
+#: windowstyle/bookmarks.py
+msgid "Change Icon"
+msgstr "Αλαγή εικονιδίου"
+
+#: windowstyle/bookmarks.py
+msgid "Search icons…"
+msgstr "Εύρεση εικονιδίων…"
+
+#: windowstyle/bookmarks.py
+msgid "Reset"
+msgstr "Επαναφορά"
+
+#: windowstyle/column_view.py
+msgid "Select"
+msgstr "Επιλογή"
+
+#: windowstyle/column_view.py
+msgid "Beta"
+msgstr "Beta"
+
+#: windowstyle/column_view.py
+msgid "Early access feature. It may contain bugs or inconsistencies."
+msgstr ""
+"Λειτουργία πρόωρης πρόσβασης. Μπορεί να περιέχει σφάλματα ή ανακρίβειες."
+
+#: windowstyle/column_view.py
+msgid "Column View"
+msgstr "Προβολή κολώνας"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} αντικείμενο"
+msgstr[1] "{n} αντικείμενα"
+
+#: windowstyle/common.py
+msgid "Today"
+msgstr "Σήμερα"
+
+#: windowstyle/common.py
+msgid "Yesterday"
+msgstr "Χθές"
+
+#: windowstyle/common.py
+msgid "Tomorrow"
+msgstr "Αύριο"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "Πριν {n} ημέρα"
+msgstr[1] "Πριν {n} ημέρες"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} day"
+msgid_plural "In {n} days"
+msgstr[0] "Σε {n} ημέρα"
+msgstr[1] "Σε {n} ημέρες"
+
+#: windowstyle/common.py
+msgid "This week"
+msgstr "Αυτήν την εβδομάδα"
+
+#: windowstyle/common.py
+msgid "Last week"
+msgstr "Την περασμένη εβδομάδα"
+
+#: windowstyle/common.py
+msgid "Next week"
+msgstr "Την επόμενη εβδομάδα"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} week ago"
+msgid_plural "{n} weeks ago"
+msgstr[0] "Πριν {n} εβδομάδα"
+msgstr[1] "Πριν {n} εβδομάδες"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} week"
+msgid_plural "In {n} weeks"
+msgstr[0] "Σε {n} εβδομάδα"
+msgstr[1] "Σε {n} εβδομάδες"
+
+#: windowstyle/common.py
+msgid "This month"
+msgstr "Αυτόν τον μήνα"
+
+#: windowstyle/common.py
+msgid "Last month"
+msgstr "Τον περασμένο μήνα"
+
+#: windowstyle/common.py
+msgid "Next month"
+msgstr "Τον επόμενο μήνα"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "Πριν {n} μήνα"
+msgstr[1] "Πριν {n} μήνες"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} month"
+msgid_plural "In {n} months"
+msgstr[0] "Σε {n} μήνα"
+msgstr[1] "Σε {n} μήνες"
+
+#: windowstyle/common.py
+msgid "This year"
+msgstr "Φέτος"
+
+#: windowstyle/common.py
+msgid "Last year"
+msgstr "Πέρισυ"
+
+#: windowstyle/common.py
+msgid "Next year"
+msgstr "Τον επόμενο χρόνο"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "Πριν {n} χρόνο"
+msgstr[1] "Πριν {n} χρόνια"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} year"
+msgid_plural "In {n} years"
+msgstr[0] "Σε {n} χρόνο"
+msgstr[1] "Σε {n} χρόνια"
+
+#: windowstyle/components.py
+msgid "Rename"
+msgstr "Μετονομασία"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Tab"
+msgstr "Άνοιγμα σε νέα καρτέλα"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Window"
+msgstr "Άνοιγμα σε νέο παράθυρο"
+
+#: windowstyle/context_menu.py
+msgid "Open With…"
+msgstr "Άνοιγμα με…"
+
+#: windowstyle/context_menu.py
+msgid "Remove from Bookmarks"
+msgstr "Αφαίρεση από Σελιδοδείκτες"
+
+#: windowstyle/context_menu.py
+msgid "Add to Bookmarks"
+msgstr "Πρόσθεση σε Σελιδοδείκτες"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Unpin from My Computer"
+msgstr "Ξεκαρφίτσωμα από Ο Υπολογιστής Mου"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Pin to My Computer"
+msgstr "Καρφίτσωμα στο Ο Υπολογιστής Μου"
+
+#: windowstyle/context_menu.py
+msgid "New Folder…"
+msgstr "Νέος φάκελος…"
+
+#: windowstyle/context_menu.py
+msgid "New Document"
+msgstr "Νέο έγγραφο"
+
+#: windowstyle/context_menu.py
+msgid "Rename…"
+msgstr "Μετονομασία…"
+
+#: windowstyle/context_menu.py
+msgid "Compress…"
+msgstr "Συμπίεση…"
+
+#: windowstyle/context_menu.py
+msgid "Move to Trash"
+msgstr "Μετακίνηση προς Απορρίμματα"
+
+#: windowstyle/main.py
+msgid "My Computer Settings"
+msgstr "Ρυθμίσεις του Ο Υπολογιστής Μου"
+
+#: windowstyle/main.py
+msgid "Open My Computer"
+msgstr "Άνοιγμα του Ο Υπολογιστής Μου"
+
+#: windowstyle/main.py
+msgid "Recommended Apps"
+msgstr "Προτεινόμενες εφαρμογές"
+
+#: windowstyle/main.py
+msgid "Other Apps"
+msgstr "Άλλες εφαρμογές"
+
+#: windowstyle/main.py
+msgid "General"
+msgstr "Γενικά"
+
+#: windowstyle/main.py
+msgid "Computer view"
+msgstr "Προβολή Υπολογιστή"
+
+#: windowstyle/main.py
+msgid "Start on the Computer view"
+msgstr "Εκκίνηση σε προβολή Υπολογιστή"
+
+#: windowstyle/main.py
+msgid "Launch directly to the Computer view instead of Home"
+msgstr "Εκκίνηση απευθείας στο Ο Υπολογιστής μου αντί για το προσωπικό φάκελο"
+
+#: windowstyle/main.py
+msgid "Panel visibility"
+msgstr "Ορατότητα καταχωρίσεων"
+
+#: windowstyle/main.py
+msgid ""
+"Choose how each group appears. Visible: shows the group as a normal "
+"separated section. Merged: folds the group into the On this Computer group. "
+"Hidden: hides the group entirely."
+msgstr ""
+"Επιλέξτε την ορατότητα του κάθε γκρούπ. Ορατό: προβολή διαχωρισμένου γκρούπ. "
+"Συγχωνευμένο: συγχωνεύει το γκρούπ με το γκρούπ Ο Υπολογιστής μου. Κρυμμένο: "
+"κρύβει το γκρούπ."
+
+#: windowstyle/main.py
+msgid "Visible"
+msgstr "Ορατό"
+
+#: windowstyle/main.py
+msgid "Merged"
+msgstr "Συγχωνευμένο"
+
+#: windowstyle/main.py
+msgid "Hidden"
+msgstr "Κρυμμένο"
+
+#: windowstyle/main.py windowstyle/my_computer_view.py
+msgid "Preferred Folders"
+msgstr "Αγαπημένοι φάκελοι"
+
+#: windowstyle/main.py
+msgid "Show system partitions"
+msgstr "Προβολή διαμερισμάτων συστήματος"
+
+#: windowstyle/main.py
+msgid "Include boot and EFI partitions in the System group"
+msgstr "Προσθήκη διαμερισμάτων boot και EFI στο γκρούπ Σύστημα"
+
+#: windowstyle/main.py
+#, fuzzy
+msgid "Hidden drives"
+msgstr "Κρυμμένο"
+
+#: windowstyle/main.py
+msgid "Drives you manually hide from the Computer view will appear here."
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Sidebar visibility"
+msgstr "Ορατότητα πλευρικής μπάρας"
+
+#: windowstyle/main.py
+msgid "Choose which locations appear on the sidebar."
+msgstr "Επιλέξτε ποιοί προορισμοί να είναι ορατοί στη πλευρική μπάρα."
+
+#: windowstyle/main.py
+msgid "Bar Color"
+msgstr "Χρώμα μπάρας"
+
+#: windowstyle/main.py
+msgid "Select or customize the bar color."
+msgstr "Επιλογή ή διαμόρφωση του χρώματος μπάρας."
+
+#: windowstyle/main.py
+msgid "Color mode"
+msgstr "Τύπος χρώματος"
+
+#: windowstyle/main.py
+msgid "System accent"
+msgstr "Χρώμα συστήματος"
+
+#: windowstyle/main.py
+msgid "Custom color"
+msgstr "Επιλογή χρώματος"
+
+#: windowstyle/main.py
+msgid "Custom gradient"
+msgstr "Επιλογή διαβάθμισης χρώματος"
+
+#: windowstyle/main.py
+msgid "Color"
+msgstr "Χρώμα"
+
+#: windowstyle/main.py
+msgid "Start color"
+msgstr "Χρώμα αρχής"
+
+#: windowstyle/main.py
+msgid "End color"
+msgstr "Χρώμα τέλους"
+
+#: windowstyle/main.py
+msgid "Extension"
+msgstr "Επέκταση"
+
+#: windowstyle/main.py
+msgid "Version"
+msgstr "Έκδοση"
+
+#: windowstyle/main.py
+msgid "Author"
+msgstr "Δημιουργός"
+
+#: windowstyle/main.py
+msgid "Source code"
+msgstr "Πηγή κώδικα"
+
+#: windowstyle/main.py
+msgid "GitHub"
+msgstr "GitHub"
+
+#: windowstyle/my_computer_view.py
+msgid "Mount"
+msgstr "Προσάρτηση"
+
+#: windowstyle/my_computer_view.py
+msgid "Hide"
+msgstr ""
+
+#: windowstyle/my_computer_view.py
+msgid "System"
+msgstr "Σύστημα"
+
+#: windowstyle/my_computer_view.py
+msgid "On this Computer"
+msgstr "Σ'αυτόν τον υπολογιστή"
+
+#: windowstyle/my_computer_view.py
+msgid "Removable"
+msgstr "Αφαιρέσιμο"
+
+#: windowstyle/my_computer_view.py
+msgid "Disc"
+msgstr "Δίσκος"
+
+#: windowstyle/widgets.py
+msgid "Not mounted"
+msgstr "Αμοντάριστος"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{free} free of {total}"
+msgstr "{free} διαθέσιμο από {total}"
+
+#: windowstyle/widgets.py
+msgid "Program"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Audio"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Font"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Image"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Archive"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Markup"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Text"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Video"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Contacts"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Calendar"
+msgstr ""
+
+#: windowstyle/widgets.py
+#, fuzzy
+msgid "Document"
+msgstr "Νέο έγγραφο"
+
+#: windowstyle/widgets.py
+msgid "Presentation"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Spreadsheet"
+msgstr ""
+
+#: windowstyle/widgets.py
+#, fuzzy, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] "Νέο έγγραφο"
+msgstr[1] "Νέο έγγραφο"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{first} and {second}"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Dimensions"
+msgstr "Διαστάσεις"

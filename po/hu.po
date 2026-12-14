@@ -1,0 +1,462 @@
+#
+# Pelach András <pelach.andras@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: windowstyle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 11:48-0800\n"
+"PO-Revision-Date: 2026-08-04 18:39+0000\n"
+"Last-Translator: Pelach András <pelach.andras@gmail.com>\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Gtranslator 48.0\n"
+
+#: windowstyle/bookmarks.py
+msgid "Change Icon"
+msgstr "Ikon cseréje"
+
+#: windowstyle/bookmarks.py
+msgid "Search icons…"
+msgstr "Ikon keresése…"
+
+#: windowstyle/bookmarks.py
+msgid "Reset"
+msgstr "Visszaállítás"
+
+#: windowstyle/column_view.py
+msgid "Select"
+msgstr "Kiválaszt"
+
+#: windowstyle/column_view.py
+msgid "Beta"
+msgstr "Béta"
+
+#: windowstyle/column_view.py
+msgid "Early access feature. It may contain bugs or inconsistencies."
+msgstr ""
+"Korai hozzáférésű funkció. Hibákat vagy következetlenségeket tartalmazhat."
+
+#: windowstyle/column_view.py
+msgid "Column View"
+msgstr "Oszlop nézet"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} elem"
+msgstr[1] "{n} elem"
+
+#: windowstyle/common.py
+msgid "Today"
+msgstr "Ma"
+
+#: windowstyle/common.py
+msgid "Yesterday"
+msgstr "Tegnap"
+
+#: windowstyle/common.py
+msgid "Tomorrow"
+msgstr "Holnap"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} napja"
+msgstr[1] "{n} napja"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} day"
+msgid_plural "In {n} days"
+msgstr[0] "{n} nap múlva"
+msgstr[1] "{n} nap múlva"
+
+#: windowstyle/common.py
+msgid "This week"
+msgstr "Ezen a héten"
+
+#: windowstyle/common.py
+msgid "Last week"
+msgstr "Múlt héten"
+
+#: windowstyle/common.py
+msgid "Next week"
+msgstr "Jövő héten"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} week ago"
+msgid_plural "{n} weeks ago"
+msgstr[0] "{n} hete"
+msgstr[1] "{n} hete"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} week"
+msgid_plural "In {n} weeks"
+msgstr[0] "{n} hét múlva"
+msgstr[1] "{n} hét múlva"
+
+#: windowstyle/common.py
+msgid "This month"
+msgstr "Ebben a hónapban"
+
+#: windowstyle/common.py
+msgid "Last month"
+msgstr "Múlt hónapban"
+
+#: windowstyle/common.py
+msgid "Next month"
+msgstr "Jövő hónapban"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} hónapja"
+msgstr[1] "{n} hónapja"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} month"
+msgid_plural "In {n} months"
+msgstr[0] "{n} hónap múlva"
+msgstr[1] "{n} hónap múlva"
+
+#: windowstyle/common.py
+msgid "This year"
+msgstr "Idén"
+
+#: windowstyle/common.py
+msgid "Last year"
+msgstr "Tavaly"
+
+#: windowstyle/common.py
+msgid "Next year"
+msgstr "Jövőre"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} éve"
+msgstr[1] "{n} éve"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} year"
+msgid_plural "In {n} years"
+msgstr[0] "{n} év múlva"
+msgstr[1] "{n} év múlva"
+
+#: windowstyle/components.py
+msgid "Rename"
+msgstr "Átnevezés"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Tab"
+msgstr "Megnyitás új lapon"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Window"
+msgstr "Megnyitás új ablakban"
+
+#: windowstyle/context_menu.py
+msgid "Open With…"
+msgstr "Megnyitás ezzel…"
+
+#: windowstyle/context_menu.py
+msgid "Remove from Bookmarks"
+msgstr "Eltávolítás a könyvjelzőkből"
+
+#: windowstyle/context_menu.py
+msgid "Add to Bookmarks"
+msgstr "Hozzáadás a könyvjelzőkhöz"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Unpin from My Computer"
+msgstr "Kitűzés eltvávolítása a Számítógépből"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Pin to My Computer"
+msgstr "Kitűzés a Számítógéphez"
+
+#: windowstyle/context_menu.py
+msgid "New Folder…"
+msgstr "Új mappa…"
+
+#: windowstyle/context_menu.py
+msgid "New Document"
+msgstr "Új dokumentum"
+
+#: windowstyle/context_menu.py
+msgid "Rename…"
+msgstr "Átnevezezés…"
+
+#: windowstyle/context_menu.py
+msgid "Compress…"
+msgstr "Csomagolás…"
+
+#: windowstyle/context_menu.py
+msgid "Move to Trash"
+msgstr "Áthelyezés a Kukába"
+
+#: windowstyle/main.py
+msgid "My Computer Settings"
+msgstr "Számítógép beállítása"
+
+#: windowstyle/main.py
+msgid "Open My Computer"
+msgstr "Számítógép nyitása"
+
+#: windowstyle/main.py
+msgid "Recommended Apps"
+msgstr "Ajánlott Appok"
+
+#: windowstyle/main.py
+msgid "Other Apps"
+msgstr "Egyéb Appok"
+
+#: windowstyle/main.py
+msgid "General"
+msgstr "Általános"
+
+#: windowstyle/main.py
+msgid "Computer view"
+msgstr "Számítógép nézet"
+
+#: windowstyle/main.py
+msgid "Start on the Computer view"
+msgstr "Számítógép nézetben indul"
+
+#: windowstyle/main.py
+msgid "Launch directly to the Computer view instead of Home"
+msgstr "Közvetlenül a Számítógép nézetbe indítás a Kezdőlap helyett"
+
+#: windowstyle/main.py
+msgid "Panel visibility"
+msgstr "Panel láthatóság"
+
+#: windowstyle/main.py
+msgid ""
+"Choose how each group appears. Visible: shows the group as a normal "
+"separated section. Merged: folds the group into the On this Computer group. "
+"Hidden: hides the group entirely."
+msgstr ""
+"Válassza ki, hogyan jelenjenek meg az egyes csoportok. Látható: a csoportot "
+"normál, elkülönített szakaszként jeleníti meg. Egyesített: a csoportot az "
+"Ezen a számítógépen csoportba rakja. Rejtett: teljesen elrejti a csoportot."
+
+#: windowstyle/main.py
+msgid "Visible"
+msgstr "Látható"
+
+#: windowstyle/main.py
+msgid "Merged"
+msgstr "Egyesített"
+
+#: windowstyle/main.py
+msgid "Hidden"
+msgstr "Rejtett"
+
+#: windowstyle/main.py windowstyle/my_computer_view.py
+msgid "Preferred Folders"
+msgstr "Kedvelt mappák"
+
+#: windowstyle/main.py
+msgid "Show system partitions"
+msgstr "Látható rendszer partíció"
+
+#: windowstyle/main.py
+msgid "Include boot and EFI partitions in the System group"
+msgstr "A rendszerindító és az EFI partíciók hozzáadása a Rendszer csoporthoz"
+
+#: windowstyle/main.py
+#, fuzzy
+msgid "Hidden drives"
+msgstr "Rejtett"
+
+#: windowstyle/main.py
+msgid "Drives you manually hide from the Computer view will appear here."
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Sidebar visibility"
+msgstr "Oldalsáv láthatósága"
+
+#: windowstyle/main.py
+msgid "Choose which locations appear on the sidebar."
+msgstr "Válassza ki, hogy mely helyek jelenjenek meg az oldalsávon."
+
+#: windowstyle/main.py
+msgid "Bar Color"
+msgstr "Sáv színe"
+
+#: windowstyle/main.py
+msgid "Select or customize the bar color."
+msgstr "Válassza ki vagy szabja testre a sáv színét."
+
+#: windowstyle/main.py
+msgid "Color mode"
+msgstr "Szín mód"
+
+#: windowstyle/main.py
+msgid "System accent"
+msgstr "Rendszer színek használata"
+
+#: windowstyle/main.py
+msgid "Custom color"
+msgstr "Választott szín"
+
+#: windowstyle/main.py
+msgid "Custom gradient"
+msgstr "Választott színátmenet"
+
+#: windowstyle/main.py
+msgid "Color"
+msgstr "Szín"
+
+#: windowstyle/main.py
+msgid "Start color"
+msgstr "Induló szín"
+
+#: windowstyle/main.py
+msgid "End color"
+msgstr "Záró szín"
+
+#: windowstyle/main.py
+msgid "Extension"
+msgstr "Kiterjesztés"
+
+#: windowstyle/main.py
+msgid "Version"
+msgstr "Verzió"
+
+#: windowstyle/main.py
+msgid "Author"
+msgstr "Szerző"
+
+#: windowstyle/main.py
+msgid "Source code"
+msgstr "Forráskód"
+
+#: windowstyle/main.py
+msgid "GitHub"
+msgstr "GitHub"
+
+#: windowstyle/my_computer_view.py
+msgid "Mount"
+msgstr "Csatolás"
+
+#: windowstyle/my_computer_view.py
+msgid "Hide"
+msgstr ""
+
+#: windowstyle/my_computer_view.py
+msgid "System"
+msgstr "Rendszer"
+
+#: windowstyle/my_computer_view.py
+msgid "On this Computer"
+msgstr "Számítógép"
+
+#: windowstyle/my_computer_view.py
+msgid "Removable"
+msgstr "Eltávolítható"
+
+#: windowstyle/my_computer_view.py
+msgid "Disc"
+msgstr "Lemez"
+
+#: windowstyle/widgets.py
+msgid "Not mounted"
+msgstr "Nincs csatolva"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{free} free of {total}"
+msgstr "{free} szabad {total}-ból"
+
+#: windowstyle/widgets.py
+msgid "Program"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Audio"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Font"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Image"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Archive"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Markup"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Text"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Video"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Contacts"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Calendar"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Document"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Presentation"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Spreadsheet"
+msgstr ""
+
+#: windowstyle/widgets.py
+#, fuzzy, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] "Új dokumentum"
+msgstr[1] "Új dokumentum"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{first} and {second}"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Dimensions"
+msgstr "Dimenziók"

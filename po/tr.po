@@ -1,0 +1,458 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: windowstyle\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-01 11:48-0800\n"
+"PO-Revision-Date: 2026-08-06 17:34+0000\n"
+"Last-Translator: Taylan Tatlı\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.9\n"
+
+#: windowstyle/bookmarks.py
+msgid "Change Icon"
+msgstr "Simge Değiştir"
+
+#: windowstyle/bookmarks.py
+msgid "Search icons…"
+msgstr "Simge ara…"
+
+#: windowstyle/bookmarks.py
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: windowstyle/column_view.py
+msgid "Select"
+msgstr "Seç"
+
+#: windowstyle/column_view.py
+msgid "Beta"
+msgstr "Beta"
+
+#: windowstyle/column_view.py
+msgid "Early access feature. It may contain bugs or inconsistencies."
+msgstr "Erken erişim özelliği. Hatalar veya tutarsızlıklar içerebilir."
+
+#: windowstyle/column_view.py
+msgid "Column View"
+msgstr "Sütun Görünümü"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} öge"
+msgstr[1] "{n} öge"
+
+#: windowstyle/common.py
+msgid "Today"
+msgstr "Bugün"
+
+#: windowstyle/common.py
+msgid "Yesterday"
+msgstr "Dün"
+
+#: windowstyle/common.py
+msgid "Tomorrow"
+msgstr "Yarın"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} gün önce"
+msgstr[1] "{n} gün önce"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} day"
+msgid_plural "In {n} days"
+msgstr[0] "{n} gün sonra"
+msgstr[1] "{n} gün sonra"
+
+#: windowstyle/common.py
+msgid "This week"
+msgstr "Bu hafta"
+
+#: windowstyle/common.py
+msgid "Last week"
+msgstr "Geçen hafta"
+
+#: windowstyle/common.py
+msgid "Next week"
+msgstr "Gelecek hafta"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} week ago"
+msgid_plural "{n} weeks ago"
+msgstr[0] "{n} hafta önce"
+msgstr[1] "{n} hafta önce"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} week"
+msgid_plural "In {n} weeks"
+msgstr[0] "{n} hafta sonra"
+msgstr[1] "{n} hafta sonra"
+
+#: windowstyle/common.py
+msgid "This month"
+msgstr "Bu ay"
+
+#: windowstyle/common.py
+msgid "Last month"
+msgstr "Geçen ay"
+
+#: windowstyle/common.py
+msgid "Next month"
+msgstr "Gelecek ay"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] "{n} ay önce"
+msgstr[1] "{n} ay önce"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} month"
+msgid_plural "In {n} months"
+msgstr[0] "{n} ay sonra"
+msgstr[1] "{n} ay sonra"
+
+#: windowstyle/common.py
+msgid "This year"
+msgstr "Bu yıl"
+
+#: windowstyle/common.py
+msgid "Last year"
+msgstr "Geçen yıl"
+
+#: windowstyle/common.py
+msgid "Next year"
+msgstr "Gelecek yıl"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] "{n} yıl önce"
+msgstr[1] "{n} yıl önce"
+
+#: windowstyle/common.py
+#, python-brace-format
+msgid "In {n} year"
+msgid_plural "In {n} years"
+msgstr[0] "{n} yıl sonra"
+msgstr[1] "{n} yıl sonra"
+
+#: windowstyle/components.py
+msgid "Rename"
+msgstr "Yeniden Adlandır"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Tab"
+msgstr "Yeni Sekmede Aç"
+
+#: windowstyle/context_menu.py
+msgid "Open in New Window"
+msgstr "Yeni Pencerede Aç"
+
+#: windowstyle/context_menu.py
+msgid "Open With…"
+msgstr "Birlikte Aç…"
+
+#: windowstyle/context_menu.py
+msgid "Remove from Bookmarks"
+msgstr "Yer İmlerinden Kaldır"
+
+#: windowstyle/context_menu.py
+msgid "Add to Bookmarks"
+msgstr "Yer İmlerine Ekle"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Unpin from My Computer"
+msgstr "Bilgisayarımdan Sabitlemeyi Kaldır"
+
+#: windowstyle/context_menu.py
+#: windowstyle/preferred_folders.py
+msgid "Pin to My Computer"
+msgstr "Bilgisayarıma Sabitle"
+
+#: windowstyle/context_menu.py
+msgid "New Folder…"
+msgstr "Yeni Klasör…"
+
+#: windowstyle/context_menu.py
+msgid "New Document"
+msgstr "Yeni Belge"
+
+#: windowstyle/context_menu.py
+msgid "Rename…"
+msgstr "Yeniden Adlandır…"
+
+#: windowstyle/context_menu.py
+msgid "Compress…"
+msgstr "Sıkıştır…"
+
+#: windowstyle/context_menu.py
+msgid "Move to Trash"
+msgstr "Çöp Kutusuna Taşı"
+
+#: windowstyle/main.py
+msgid "My Computer Settings"
+msgstr "Bilgisayarım Ayarları"
+
+#: windowstyle/main.py
+msgid "Open My Computer"
+msgstr "Bilgisayarımı Aç"
+
+#: windowstyle/main.py
+msgid "Recommended Apps"
+msgstr "Tavsiye Edilen Uygulamalar"
+
+#: windowstyle/main.py
+msgid "Other Apps"
+msgstr "Diğer Uygulamalar"
+
+#: windowstyle/main.py
+msgid "General"
+msgstr "Genel"
+
+#: windowstyle/main.py
+msgid "Computer view"
+msgstr "Bilgisayar görünümü"
+
+#: windowstyle/main.py
+msgid "Start on the Computer view"
+msgstr "Bilgisayar görünümünde başlat"
+
+#: windowstyle/main.py
+msgid "Launch directly to the Computer view instead of Home"
+msgstr "Ev yerine doğrudan Bilgisayar görünümünü aç"
+
+#: windowstyle/main.py
+msgid "Panel visibility"
+msgstr "Panel görünürlüğü"
+
+#: windowstyle/main.py
+msgid ""
+"Choose how each group appears. Visible: shows the group as a normal "
+"separated section. Merged: folds the group into the On this Computer group. "
+"Hidden: hides the group entirely."
+msgstr ""
+"Her grubun nasıl görüneceğini seçin. Görünür: grubu normal, ayrı bir bölüm "
+"olarak gösterir. Birleştirilmiş: grubu Bu Bilgisayarda grubunun içine "
+"toplar. Gizli: grubu tamamen gizler."
+
+#: windowstyle/main.py
+msgid "Visible"
+msgstr "Görünür"
+
+#: windowstyle/main.py
+msgid "Merged"
+msgstr "Birleştirilmiş"
+
+#: windowstyle/main.py
+msgid "Hidden"
+msgstr "Gizli"
+
+#: windowstyle/main.py windowstyle/my_computer_view.py
+msgid "Preferred Folders"
+msgstr "Tercih Edilen Klasörler"
+
+#: windowstyle/main.py
+msgid "Show system partitions"
+msgstr "Sistem bölümlerini göster"
+
+#: windowstyle/main.py
+msgid "Include boot and EFI partitions in the System group"
+msgstr "Önyükleme ve EFI bölümlerini Sistem grubuna dahil et"
+
+#: windowstyle/main.py
+#, fuzzy
+msgid "Hidden drives"
+msgstr "Gizli"
+
+#: windowstyle/main.py
+msgid "Drives you manually hide from the Computer view will appear here."
+msgstr ""
+
+#: windowstyle/main.py
+msgid "Sidebar visibility"
+msgstr "Kenar çubuğu görünürlüğü"
+
+#: windowstyle/main.py
+msgid "Choose which locations appear on the sidebar."
+msgstr "Kenar çubuğunda hangi konumların görüneceğini seçin."
+
+#: windowstyle/main.py
+msgid "Bar Color"
+msgstr "Çubuk Rengi"
+
+#: windowstyle/main.py
+msgid "Select or customize the bar color."
+msgstr "Çubuk rengini seçin veya özelleştirin."
+
+#: windowstyle/main.py
+msgid "Color mode"
+msgstr "Renk modu"
+
+#: windowstyle/main.py
+msgid "System accent"
+msgstr "Sistem vurgu rengi"
+
+#: windowstyle/main.py
+msgid "Custom color"
+msgstr "Özel renk"
+
+#: windowstyle/main.py
+msgid "Custom gradient"
+msgstr "Özel gradyan"
+
+#: windowstyle/main.py
+msgid "Color"
+msgstr "Renk"
+
+#: windowstyle/main.py
+msgid "Start color"
+msgstr "Başlangıç rengi"
+
+#: windowstyle/main.py
+msgid "End color"
+msgstr "Bitiş rengi"
+
+#: windowstyle/main.py
+msgid "Extension"
+msgstr "Eklenti"
+
+#: windowstyle/main.py
+msgid "Version"
+msgstr "Sürüm"
+
+#: windowstyle/main.py
+msgid "Author"
+msgstr "Yazar"
+
+#: windowstyle/main.py
+msgid "Source code"
+msgstr "Kaynak kodu"
+
+#: windowstyle/main.py
+msgid "GitHub"
+msgstr "GitHub"
+
+#: windowstyle/my_computer_view.py
+msgid "Mount"
+msgstr "Bağla"
+
+#: windowstyle/my_computer_view.py
+msgid "Hide"
+msgstr ""
+
+#: windowstyle/my_computer_view.py
+msgid "System"
+msgstr "Sistem"
+
+#: windowstyle/my_computer_view.py
+msgid "On this Computer"
+msgstr "Bu Bilgisayarda"
+
+#: windowstyle/my_computer_view.py
+msgid "Removable"
+msgstr "Çıkarılabilir"
+
+#: windowstyle/my_computer_view.py
+msgid "Disc"
+msgstr "Disk"
+
+#: windowstyle/widgets.py
+msgid "Not mounted"
+msgstr "Bağlanmamış"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{free} free of {total}"
+msgstr "{total} alanda {free} boş"
+
+#: windowstyle/widgets.py
+msgid "Program"
+msgstr "Program"
+
+#: windowstyle/widgets.py
+msgid "Audio"
+msgstr "Ses"
+
+#: windowstyle/widgets.py
+msgid "Font"
+msgstr "Yazı tipi"
+
+#: windowstyle/widgets.py
+msgid "Image"
+msgstr "Resim"
+
+#: windowstyle/widgets.py
+msgid "Archive"
+msgstr "Arşiv"
+
+#: windowstyle/widgets.py
+msgid "Markup"
+msgstr "Biçimlendirme"
+
+#: windowstyle/widgets.py
+msgid "Text"
+msgstr "Metin"
+
+#: windowstyle/widgets.py
+msgid "Video"
+msgstr "Video"
+
+#: windowstyle/widgets.py
+msgid "Contacts"
+msgstr "Kişiler"
+
+#: windowstyle/widgets.py
+msgid "Calendar"
+msgstr "Takvim"
+
+#: windowstyle/widgets.py
+msgid "Document"
+msgstr "Belge"
+
+#: windowstyle/widgets.py
+msgid "Presentation"
+msgstr "Sunum"
+
+#: windowstyle/widgets.py
+msgid "Spreadsheet"
+msgstr "Hesap tablosu"
+
+#: windowstyle/widgets.py
+#, fuzzy, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] "Belge"
+msgstr[1] "Belge"
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{n} folder"
+msgid_plural "{n} folders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: windowstyle/widgets.py
+#, python-brace-format
+msgid "{first} and {second}"
+msgstr ""
+
+#: windowstyle/widgets.py
+msgid "Dimensions"
+msgstr "Boyutlar"

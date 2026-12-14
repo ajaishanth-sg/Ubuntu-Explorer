@@ -1,0 +1,7 @@
+rebuild_on_tag:
+  steps:
+    - trigger_services:
+        project: home:windowstyledev
+        package: windowstyle
+  filters:
+    event: tag_push
